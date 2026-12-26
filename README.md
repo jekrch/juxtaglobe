@@ -13,6 +13,7 @@ An interactive dual-globe visualization tool that lets you explore Earth from mu
   - **Prehistoric Maps**: Explore Earth's continental configurations from different geological periods
   - **Dual-Point Mode**: Set and control two independent points on Earth
 - **Location Detection**: Automatically centers on your approximate location via IP geolocation
+- **Location Search**: Find a place by name, or a US street address, on either globe
 - **Interactive Controls**: 
   - Drag to rotate globes
   - Scroll/pinch to zoom
@@ -38,9 +39,9 @@ An interactive dual-globe visualization tool that lets you explore Earth from mu
 
 ## Prehistoric Maps Available
 
-- Early Triassic (~240 Ma) - Pangea formation
-- Early Jurassic (~200 Ma) - Pangea at its peak
-- Middle Jurassic (~165 Ma) - Pangea beginning to break apart
+- Early Triassic (~240 Ma) - Pangea fully assembled
+- Early Jurassic (~200 Ma) - Pangea starting to rift
+- Middle Jurassic (~165 Ma) - Pangea breaking apart as the Central Atlantic opens
 - Early Cretaceous (~120 Ma) - Continental drift in progress
 
 *Maps courtesy of C. R. Scotese, [PALEOMAP PaleoAtlas for GPlates v3](https://doi.org/10.5281/zenodo.5460860) (CC BY 4.0)*
@@ -134,6 +135,8 @@ This will build the project and push to the `gh-pages` branch.
 - [react-globe.gl](https://github.com/vasturiano/react-globe.gl) for the globe component
 - [C. R. Scotese](http://www.scotese.com/) for prehistoric Earth maps
 - [ipapi.co](https://ipapi.co/) for IP geolocation services
+- [Photon](https://photon.komoot.io/) and the [US Census Geocoder](https://geocoding.geo.census.gov/geocoder/) for location search
+- [Esri World Imagery](https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9) and [OpenStreetMap](https://www.openstreetmap.org/) for map tiles
 
 ## License
 
